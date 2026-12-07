@@ -1,10 +1,44 @@
-# Image credits
+# Изображения и авторство
 
-- Former Treasury Chamber — image displayed by the Tashkent City Administration portal: https://tashkent.uz/ru/city/interesting-places/40
-- Kukeldash Madrasah — Adam Harangozó, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Kukeldash_Madrasah_in_Tashkent.jpg
-- Barak-Khan Madrasah — Bgag, Wikimedia Commons, CC0: https://commons.wikimedia.org/wiki/File:Barak-Khan_Madrasa.jpg
-- Hazrati Imam complex — Mrjavokh1r, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Hazrati_Imam_complex.jpg
-- Chorsu Bazaar — Adam Harangozó, Wikimedia Commons, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Chorsu_Bazaar_in_Tashkent.jpg
-- Abul-Qasim Madrasah — image displayed by the Tashkent City Administration portal: https://tashkent.uz/ru/city/interesting-places/19
+## Главная страница
 
-Check the linked file pages before reusing photographs elsewhere. The HTML pages link to the source portals and show image credits in the landmark cards.
+- «Сыр-Дарьинская область. Г. Ташкенд. Русская часть города». 1865–1872. Туркестанский альбом, этнографическая часть, часть 2, том 2, лист 112, № 347. Коллекция Библиотеки Конгресса США. Запись: https://commons.wikimedia.org/wiki/File:Syr_Darya_Oblast._City_of_Tashkent._Russian_Section_of_City_WDL10946.png ; исходный архивный идентификатор: http://hdl.loc.gov/loc.wdl/dlc.10946 . Исторический файл не включён локально; используется внешняя загрузка с Commons, если она доступна. Перед локальным переиспользованием проверьте обозначение прав на странице файла.
+- `assets/images/urban-study.svg`: авторская декоративная условная схема, созданная для Royal Tashkent. Не историческая карта, не реконструкция фактической планировки Ташкента и не изображение конкретных зданий. Не выдаётся за архивный материал.
+- `assets/images/mark.svg`: оригинальный графический знак сайта; не исторический герб или изображение памятника.
+
+## Здания
+
+### Дворец великого князя Николая Константиновича
+
+Все четыре локальных фотографии извлечены без генерации из PDF-буклета, предоставленного владельцем проекта 7 декабря 2026 года. Никакие созданные ИИ иллюстрации из буклета на сайт не перенесены. Исходное разрешение ограничено разрешением встроенных изображений. Право на публичную перепубликацию не подтверждено; перед публикацией владелец должен проверить лицензии или заменить фото на разрешённые аналоги.
+
+- `assets/images/romanov-palace/facade.jpg` — фасад, стр. 1 буклета. Первичный фотокредит не установлен (612×237).
+- `assets/images/romanov-palace/interior.jpg` — интерьер, стр. 1. Первичный фотокредит не установлен (111×180).
+- `assets/images/romanov-palace/deer.jpg` — бронзовый олень, стр. 2. Георгий Намазов / UzNews.uz, как указано в буклете (250×235); точный URL первичной публикации и лицензия не установлены.
+- `assets/images/romanov-palace/eastern-hall.jpg` — восточный зал, стр. 2. Первичный фотокредит не установлен (237×234).
+
+Дополнительные фотографии и архивные открытки обнаружены на Wikimedia Commons и в исторических публикациях, но скачать оригиналы в рабочую среду не удалось. Не использовать непроверенную лицензию или искусственно улучшенное изображение как архивный оригинал. Повторение фасада в карточке каталога и начале статьи служит навигации; внутри статьи снимки не повторяются.
+
+### Казённая палата (версия 1.3)
+
+- `assets/images/kazennaya-palata/facade.jpg` — фото из предоставленного PDF, стр. 1, с указанием портала хокимията: https://tashkent.uz/ru/city/interesting-places/40 . Фотограф и права не установлены.
+- `assets/images/kazennaya-palata/historic-facade.jpg` — исторический вид из PDF, стр. 1; первичный фотокредит и дата не подтверждены. Не отождествлять с каталогом снимка мостовой.
+- `assets/images/kazennaya-palata/guide-postcard.jpg` — выровненный перспективный фрагмент предоставленной владельцем фотографии открытки (20261130_150138.webp); человек, руки и фон исключены. Цветная версия того же вида найдена на https://dkm.gov.uz/en-US/starinnye-zdania-taskenta (файл https://dkm.gov.uz/uploads/2020/04/12-56.jpg). Скачать онлайн-файл не удалось. Дата открытки, издатель и права на репродукцию не подтверждены. Перед публичной публикацией проверить права.
+
+
+### Мариинское женское училище (1.4)
+
+- Исторический фасад: https://commons.wikimedia.org/wiki/File:Mariinsky_Women%27s_School_in_Tashkent_(1910s).jpg — 1910–1917, неизвестный автор, Public Domain Mark согласно Commons.
+- Более поздний фасад: https://commons.wikimedia.org/wiki/File:Ambassade_de_France_%C3%A0_Tachkent.JPG — TwoWings; условия лицензии проверять по карточке файла перед публикацией, полный текст лицензии в доступной выдаче не подтверждён.
+- Оба файла подключены извне через Wikimedia: скачивание в рабочую среду не удалось. При недоступности изображения показывается нейтральная локальная заглушка `assets/images/mariinsky-school/photo-unavailable.svg`, не изображающая конкретное здание.
+- Фотографии из предоставленного буклета не перенесены: идентифицированы чужая мужская гимназия и выпуск женской гимназии 1917 года; происхождение остальных снимков не подтверждено.
+
+
+### Дизельная электростанция / CCA Tashkent (1.5)
+
+Три изображения вырезаны из предоставленного буклета одноклассницы (1 (2).webp, 7 декабря 2026), без ИИ и без подмены оригинала. Для каждого найден совпадающий опубликованный снимок; это подтверждение объекта, не подтверждение лицензии.
+
+- `assets/images/cca-tashkent/facade.jpg` — фасад до реконструкции. Совпадающее фото: George Nelson, Art Focus Now, 10.05.2019, https://artfocusnow.com/discoveries/uzbekistans-contemporary-art-gets-a-timely-boost/ . Первичный фотограф не установлен.
+- `assets/images/cca-tashkent/hall-before.jpg` — зал до реконструкции, совпадающее фото в Podrobno.uz от 19.03.2019: https://podrobno.uz/cat/obchestvo/v-tashkente-otkryvaetsya-pervyy-v-uzbekistane/ . Первичный фотограф не установлен.
+- `assets/images/cca-tashkent/hall-after.jpg` — зал после реконструкции, совпадающее фото в Finestre sull’Arte от 28.09.2026: https://www.finestresullarte.info/en/museums/uzbekistan-s-first-permanent-center-for-contemporary-art-opens . Первичный фотограф и лицензия не подтверждены.
+- Права на публичное размещение всех трёх изображений необходимо подтвердить или заменить их разрешёнными аналогами. Иллюстрации конки, генераторов и другие неподтверждённые виды из буклета не переносились.

@@ -1,30 +1,35 @@
-# Tashkent Heritage — static website
+# Royal Tashkent — версия 1.1
 
-A small, multilingual static website about the historical landmarks and architecture of Tashkent. Built from plain HTML, CSS and JavaScript; no build step, framework, server, database or search service is required.
+Историко-архитектурный цифровой архив Ташкента, 1865–1917. Статический сайт на HTML, CSS и JavaScript. Языки: русский, узбекский (латиница), английский. В каталоге один одобренный объект: дворец великого князя Николая Константиновича.
 
-## Pages
+## Запуск и публикация
 
-- `index.html` — main page and project overview (no search bar)
-- `landmarks.html` — landmark catalogue with category filters and expandable details
-- `districts.html` — historic urban areas
-- `architecture.html` — architectural features and visual language
-- `sources.html` — research sources and image attributions
+1. Распакуйте ZIP. Откройте `index.html` в браузере для предварительного просмотра. Для проверки всех относительных ссылок и сохранения языка удобнее запускать локальный HTTP-сервер из папки проекта: `python -m http.server 8000`, затем `http://localhost:8000/`.
+2. На GitHub загрузите **содержимое** распакованной папки в корень репозитория. Не вкладывайте весь сайт в дополнительную папку. `index.html`, `landmarks.html` и `sources.html` должны лежать в корне.
+3. Если репозиторий уже связан с Cloudflare Pages, новый коммит в рабочую ветку запустит обновление при включённых автоматических сборках. Для новой настройки выберите статический проект: framework preset None, без команды сборки, каталог публикации — корень репозитория (`.`). Не удаляйте старые файлы без резервной копии. Старые `districts.html` и `architecture.html` не входят в новую навигацию; архив содержит только три основные страницы.
+4. Проверьте опубликованный адрес и загрузку архивного фото. Настройки аккаунта и действующая конфигурация Cloudflare не изменялись.
 
-## Local preview
+## Файлы
 
-Open `index.html` in a browser. For a more consistent local preview, run a simple static server from this folder, for example `python -m http.server 8000`, then open `http://localhost:8000`.
+- `index.html`, `landmarks.html`, `sources.html` — три основные страницы.
+- `css/site.css` — единый адаптивный дизайн.
+- `js/site.js` — общая навигация, языки, каталог, источники и рендерер страниц зданий.
+- `js/data/content.js` — переводы интерфейса, историческое введение и реестр источников.
+- `js/data/buildings.js` — массив одобренных зданий.
+- `landmarks/` — отдельные HTML-страницы зданий (дворец: `romanov-palace.html`).
+- `assets/images/` — локальные изображения, включая декоративную схему.
+- `PROJECT_STATE.md`, `PROJECT_INSTRUCTIONS.md`, `IMAGE-CREDITS.md` — состояние, требования и происхождение изображений.
 
-## GitHub Pages
+## Как добавить здание
 
-1. Create a GitHub repository.
-2. Upload the contents of this folder (not the folder wrapper) to the repository root.
-3. In **Settings → Pages**, choose **Deploy from a branch**, select `main` and `/ (root)`.
-4. Save. GitHub Pages will publish `index.html` as the home page.
+1. Получить явное разрешение владельца, изучить буклет и его QR-коды. Проверить факты и права на фотографии.
+2. Поместить фотографии в `assets/images/<id>/`. Добавить только подтверждённые сведения и качественные переводы RU/UZ/EN.
+3. В `js/data/buildings.js` внести объект со стабильным `id`, `path` (например `landmarks/<id>.html`), `title`, `modernName`, `period`, `summary`, `image`, `imageAlt`, `imageCaption`, `sections`, `sourceIds`, `brochure` (если дана действующая ссылка). Текстовые поля — объекты `{ru: '…', uz: '…', en: '…'}`; `sections` содержит объекты `{title, paragraphs: [...], images: [{path, alt, caption, creditUrl}]}`. Не добавлять тестовые записи в рабочий массив.
+4. Создать страницу `landmarks/<id>.html` на основе `index.html`: изменить `data-page="building"`, добавить `data-id="<id>"`, установить `data-root="../"`; заменить пути CSS, JS и favicon на `../css/...`, `../js/...`, `../assets/...`.
+5. Добавить новые источники в общий реестр `RT_SOURCES` в `content.js` с уникальным `id`, группой, названием, метаданными, описанием и URL. Повторно использовать `id` существующего источника; список `sourceIds` задаёт индивидуальную библиографию здания. Сохранять порядок общих источников, поскольку [1]–[3] в историческом введении ссылаются на него. В статье ссылки [n] автоматически ведут к источнику с индексом n в `sourceIds` в конце той же страницы.
+6. Указать рабочий Google Drive URL в `brochure`; если URL ещё нет — оставить поле пустым (показывается информационный блок без кнопки).
+7. Обновить `IMAGE-CREDITS.md` и `PROJECT_STATE.md`. Проверить три языка, мобильную вёрстку, все внутренние ссылки и сохранность старого контента.
 
-## Images and attribution
+## Изображение главной
 
-This site hotlinks photographs from Wikimedia Commons and the Tashkent City Administration portal. An internet connection is required for the photographs to load. Image authors and licences are listed in the Sources page. If you want a fully self-contained repository, download/reuse the images according to their licence terms, place them in `assets/images/`, and update the image URLs at the top of `js/site.js`.
-
-## Editing content
-
-Main content, translations (RU / UZ / EN), external source links and image URLs are in `js/site.js`. Shared visual styles are in `css/site.css`.
+Каталожная запись снимка из Туркестанского альбома найдена. Снимок запрашивается с Wikimedia Commons при открытии страницы. Если сеть или Wikimedia недоступны, отображается локальная условная схема и ссылка на архивную запись. Загрузка самого исторического файла в рабочую среду не удалась. После получения разрешённой локальной копии поместите её в `assets/images/` и замените `photoURL` в `js/site.js` на локальный путь. Сайт в остальном не зависит от внешних сервисов или шрифтов.
